@@ -6,3 +6,7 @@ export default defineConfig({
   base: '/triviral/',
   plugins: [react()],
 })
+export default defineConfig({
+  base: '/triviral-app/',
+  plugins: [react()],
+})
