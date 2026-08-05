@@ -11,6 +11,7 @@ import type {
   Vibe,
 } from "./data/types";
 import { library, PLATFORM_LABELS } from "./data/options";
+import { COACH } from "./data/coachConfig";
 import { generateCaptions, type GeneratedCaption } from "./lib/engine";
 import { remixCaption } from "./lib/remix";
 
@@ -26,6 +27,9 @@ const PILLAR_LABELS: Record<Pillar | "any", string> = {
   "pro-spotlight": "🎽 Pro Spotlight",
   "injury-prevention": "🩹 Injury Prevention",
   "beginner-start": "🌱 Beginner Start",
+  "hyrox-hybrid": "🛷 HYROX & Hybrid",
+  "coach-sam": "🎖️ Coach Sam",
+  "race-countdown": "⏳ Race Countdown",
 };
 
 const MEDIA_LABELS: Record<MediaType, string> = {
@@ -43,6 +47,7 @@ const DISCIPLINE_LABELS: Record<Discipline, string> = {
   brick: "🧱 Brick",
   race: "🏁 Race day",
   recovery: "😴 Recovery",
+  hyrox: "🛷 HYROX",
   general: "🎯 General",
 };
 
@@ -59,9 +64,10 @@ const CTA_LABELS: Record<CTA, string> = {
   none: "🚫 None",
   follow: "➕ Follow for more",
   "comment-pb": "💬 Comment your PB",
+  "comment-link": "👇 Link in first comment",
   save: "📌 Save this",
   "link-bio": "🔗 Link in bio",
-  dm: "📩 DM me",
+  dm: '📩 DM "PLAN" to coach',
   "tag-partner": "👯 Tag a training partner",
   share: "🔁 Share / repost",
 };
@@ -322,7 +328,7 @@ export default function App() {
           <h1 className="text-xl font-extrabold tracking-tight text-slate-900">
             🏊🚴🏃 TriViral
             <span className="ml-2 text-sm font-medium text-slate-500">
-              Triathlon Viral Caption Engine
+              {COACH.brand} Caption Engine
             </span>
           </h1>
           <nav className="flex gap-2">

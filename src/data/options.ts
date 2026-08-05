@@ -1,4 +1,5 @@
 import type { CTA, Discipline, Platform } from "./types";
+import { COACH } from "./coachConfig";
 import { trainingScience } from "./library/trainingScience";
 import { techGear } from "./library/techGear";
 import { conditions } from "./library/conditions";
@@ -9,6 +10,9 @@ import { dataMetrics } from "./library/dataMetrics";
 import { proSpotlight } from "./library/proSpotlight";
 import { injuryPrevention } from "./library/injuryPrevention";
 import { beginner } from "./library/beginner";
+import { hyrox } from "./library/hyrox";
+import { coachSam } from "./library/coachSam";
+import { events } from "./library/events";
 
 export const library = [
   ...trainingScience,
@@ -21,6 +25,9 @@ export const library = [
   ...proSpotlight,
   ...injuryPrevention,
   ...beginner,
+  ...hyrox,
+  ...coachSam,
+  ...events,
 ];
 
 export const PLATFORM_LABELS: Record<Platform, string> = {
@@ -33,21 +40,23 @@ export const PLATFORM_LABELS: Record<Platform, string> = {
 };
 
 export const CTA_TEXT: Record<Exclude<CTA, "none">, string> = {
-  follow: "Follow for more triathlon science & training tips 🏊🚴🏃",
+  follow: COACH.followCta,
   "comment-pb": "Drop your PB in the comments 👇",
+  "comment-link": COACH.commentLinkCta,
   save: "Save this for your next training block 📌",
-  "link-bio": "Full breakdown at the link in bio 🔗",
-  dm: "DM me “COACH” if you want a plan built around your life 📩",
+  "link-bio": COACH.linkBioCta,
+  dm: COACH.planCta,
   "tag-partner": "Tag your training partner who needs to see this 👯",
   share: "Share this with a training partner who needs it 🔁",
 };
 
 export const CTA_TEXT_TH: Record<Exclude<CTA, "none">, string> = {
-  follow: "ติดตามไว้สำหรับวิทยาศาสตร์ไตรกีฬาและทิปการซ้อม 🏊🚴🏃",
+  follow: "ติดตามไว้สำหรับวิทยาศาสตร์ไตรกีฬาและ HYROX จากเจ้าของสถิติประเทศ 🏊🚴🏃🛷",
   "comment-pb": "เมนต์บอก PB ของคุณหน่อย 👇",
+  "comment-link": "ลิงก์แผนซ้อมอยู่ในคอมเมนต์แรก 👇",
   save: "เซฟไว้สำหรับบล็อกซ้อมถัดไป 📌",
-  "link-bio": "อ่านฉบับเต็มได้ที่ลิงก์ในไบโอ 🔗",
-  dm: "DM คำว่า “COACH” ถ้าอยากได้แผนซ้อมที่เข้ากับชีวิตคุณ 📩",
+  "link-bio": "แผนซ้อมและรายละเอียดโค้ชชิงอยู่ที่ลิงก์ในไบโอ 🔗",
+  dm: `DM คำว่า "${COACH.planKeyword}" — แผนซ้อมออนไลน์ไตรกีฬาและ HYROX บน TrainingPeaks 📩`,
   "tag-partner": "แท็กเพื่อนซ้อมที่ต้องเห็นโพสต์นี้ 👯",
   share: "แชร์ให้เพื่อนซ้อมที่ต้องเห็นอันนี้ 🔁",
 };
@@ -61,6 +70,7 @@ const DISCIPLINE_TAGS: Record<Discipline, string[]> = {
   brick: ["#bricksession", "#swimbikerun", "#triathlonlife"],
   race: ["#raceday", "#ironman", "#ironman703", "#trilife"],
   recovery: ["#recovery", "#restday", "#trainingsmart"],
+  hyrox: ["#hyrox", "#hybridathlete", "#hyroxtraining", "#mavinnhybrid"],
   general: ["#swimbikerun", "#trilife", "#endurancetraining"],
 };
 

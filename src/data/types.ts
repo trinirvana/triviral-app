@@ -15,6 +15,7 @@ export type Discipline =
   | "brick"
   | "race"
   | "recovery"
+  | "hyrox"
   | "general";
 
 export type Pillar =
@@ -27,7 +28,10 @@ export type Pillar =
   | "data-metrics"
   | "pro-spotlight"
   | "injury-prevention"
-  | "beginner-start";
+  | "beginner-start"
+  | "hyrox-hybrid"
+  | "coach-sam"
+  | "race-countdown";
 
 export type Vibe =
   | "educate"
@@ -41,6 +45,7 @@ export type CTA =
   | "none"
   | "follow"
   | "comment-pb"
+  | "comment-link"
   | "save"
   | "link-bio"
   | "dm"

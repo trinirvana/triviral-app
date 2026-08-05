@@ -281,5 +281,117 @@ export const racing: KnowledgeEntry[] = [
       },
     ],
   },
+  {
+    id: "taper-science",
+    pillar: "racing",
+    title: "Taper Science — Sharpening Without Panicking",
+    summary:
+      "The 2–3 week taper drops volume 40–60% while keeping intensity high. Fitness is already banked; the taper trades fatigue for freshness. The #1 taper mistake is cramming missed training.",
+    keyFacts: [
+      "Drop volume 40–60%, keep race-pace intensity in small doses.",
+      "Fitness is set ~3 weeks out — the taper reveals it.",
+      "Taper tantrums (phantom pains, doubt) are normal and harmless.",
+      "Never cram missed sessions into taper weeks.",
+    ],
+    source: "Taper research; race-week coaching practice",
+    templates: [
+      {
+        hook: "The hardest part of tapering is trusting it. 🧘",
+        hookTh: "ส่วนที่ยากที่สุดของเทเปอร์คือการเชื่อมัน 🧘",
+        body: "Taper rules for the final 2–3 weeks:\n\n📉 Volume down 40–60%\n⚡ Intensity stays — small, sharp, race-pace\n🚫 NO cramming missed sessions\n😬 Phantom aches + doubt = normal. Ignore them.\n\nFitness is banked. Now you're just making the withdrawal.\n\nChiang Rai athletes: we're entering this zone soon. {context}",
+        bodyTh: "กฎเทเปอร์ 2–3 สัปดาห์สุดท้าย:\n\n📉 ลดวอลุ่ม 40–60%\n⚡ ความหนักอยู่ — น้อย คม เปซแข่ง\n🚫 ห้ามอัดเซสชันที่พลาด\n😬 ปวดปลอมๆ + สงสัยตัวเอง = ปกติ เพิกเฉย\n\nความฟิตฝากธนาคารไว้แล้ว ตอนนี้แค่รอถอน\n\nทีมเชียงราย: เรากำลังจะเข้าโซนนี้เร็วๆ นี้ {context}",
+        platforms: ["instagram", "facebook", "twitter"],
+        media: ["carousel", "text"],
+        disciplines: ["race", "recovery"],
+        vibes: ["educate", "motivate"],
+        ctas: ["save", "follow"],
+        variables: ["context"],
+      },
+    ],
+  },
+  {
+    id: "iron-pacing-discipline",
+    pillar: "racing",
+    title: "Iron Pacing — The Race Is Won at km 130 of the Bike",
+    summary:
+      "Full-distance pacing: swim controlled, bike at the power you can run after, and treat the first 30km of the run as damage control. Every watt over target on the bike costs minutes on the run.",
+    keyFacts: [
+      "Over-biking by 5% can cost 15+ minutes on the run.",
+      "The bike's job: deliver you to T2 able to run, not fastest split.",
+      "First 10km of the run should feel 'too easy'.",
+      "Negative-split runs win age-group races.",
+    ],
+    source: "Long-course pacing data; Coach Sam race-craft",
+    templates: [
+      {
+        hook: "Your bike split doesn't matter if you walk the marathon. 🚴",
+        hookTh: "เวลาปั่นของคุณไม่มีความหมายถ้าคุณต้องเดินมาราธอน 🚴",
+        body: "Full-distance pacing truths:\n\n⚠️ +5% power on the bike = -15 min on the run\n🎯 The bike's job: deliver legs that can run\n🐢 First 10km of the run should feel 'too easy'\n📈 Negative splits win age-group races\n\nRace with your head for 7 hours. Then with your heart for 1.\n\nThat's how records — and PBs — are made. {context}",
+        bodyTh: "ความจริงเรื่องเปซระยะฟูล:\n\n⚠️ เพาเวอร์ปั่นเกิน 5% = เสีย 15 นาทีตอนวิ่ง\n🎯 หน้าที่ของช่วงปั่น: ส่งขาที่วิ่งได้ไปถึง T2\n🐢 10 กม. แรกของการวิ่งควรรู้สึก 'ง่ายเกินไป'\n📈 เนกาทีฟสปลิตชนะเรซเอจกรุ๊ป\n\nแข่งด้วยหัว 7 ชั่วโมง แล้วค่อยแข่งด้วยใจ 1 ชั่วโมง\n\nนี่คือวิธีสร้างสถิติ — และ PB {context}",
+        platforms: ["instagram", "facebook", "linkedin", "twitter"],
+        media: ["carousel", "text"],
+        disciplines: ["race", "bike", "run"],
+        vibes: ["educate", "hot-take"],
+        ctas: ["save", "follow"],
+        variables: ["context"],
+      },
+    ],
+  },
+  {
+    id: "race-nutrition-rehearsal",
+    pillar: "racing",
+    title: "Nothing New on Race Day — Nutrition Rehearsal",
+    summary:
+      "Race fueling is a trained skill: 60–90g carbs/hour on the bike, practiced on every long session until the gut tolerates it. Race day executes the rehearsal — it never improvises.",
+    keyFacts: [
+      "Target 60–90g carbs/hour on the bike (gut-trainable).",
+      "Sodium needs vary widely — test in heat, not on race day.",
+      "The gut adapts over 4–8 weeks of fueled training.",
+      "Every long session doubles as a nutrition rehearsal.",
+    ],
+    source: "Sports nutrition research; race fueling practice",
+    templates: [
+      {
+        hook: "Bonking at km 30 isn't bad luck. It's bad rehearsal. 🥤",
+        hookTh: "ถังหมดที่ กม.30 ไม่ใช่ดวงไม่ดี แต่คือการซ้อมที่ผิด 🥤",
+        body: "The fueling protocol that finishes races:\n\n🥤 60–90g carbs/hour on the bike — trained, not hoped\n🧂 Sodium tested in heat BEFORE race day\n🍌 Gut trained over 4–8 weeks of fueled long sessions\n📋 Race day = execute the rehearsal, change nothing\n\nYour stomach is a muscle. Train it like one. {context}",
+        bodyTh: "โปรโตคอลพลังงานที่พาถึงเส้นชัย:\n\n🥤 คาร์บ 60–90 กรัม/ชม. ตอนปั่น — ฝึกเอา ไม่ใช่หวังเอา\n🧂 ทดสอบโซเดียมในอากาศร้อนก่อนวันแข่ง\n🍌 ฝึกกระเพาะ 4–8 สัปดาห์จากเซสชันยาวที่มีพลังงาน\n📋 วันแข่ง = ทำตามที่ซ้อม เปลี่ยนอะไรไม่ได้เลย\n\nกระเพาะคุณคือกล้ามเนื้อ ฝึกมันเหมือนกล้ามเนื้อ {context}",
+        platforms: ["instagram", "facebook", "twitter"],
+        media: ["carousel", "text"],
+        disciplines: ["race", "recovery"],
+        vibes: ["educate"],
+        ctas: ["save", "follow"],
+        variables: ["context"],
+      },
+    ],
+  },
+  {
+    id: "post-race-recovery-week",
+    pillar: "racing",
+    title: "The Week After — Recover Like You Raced",
+    summary:
+      "The post-A-race week decides how fast the next block starts: full rest 2–3 days, easy movement after, no intensity for 7–10 days, and honest debrief notes while the race is fresh.",
+    keyFacts: [
+      "2–3 full rest days after a long-course A-race.",
+      "No intensity for 7–10 days — adaptation happens now.",
+      "Write the race debrief within 48 hours.",
+      "The next season starts with recovery, not training.",
+    ],
+    source: "Recovery practice; season transition coaching",
+    templates: [
+      {
+        hook: "The race ends at the finish line. The training effect doesn't. 🛌",
+        hookTh: "เรซจบที่เส้นชัย แต่ผลของการซ้อมยังไม่จบ 🛌",
+        body: "The week after your A-race:\n\n🛌 2–3 days completely off — earned, not lazy\n🚶 Easy movement after: walks, swims, spins\n🚫 No intensity for 7–10 days\n📝 Race debrief within 48 hours — while it's raw\n\nAthletes who skip this pay for it in the next block.\n\nRecover like it's your job. It is. {context}",
+        bodyTh: "สัปดาห์หลังเรซ A ของคุณ:\n\n🛌 พักเต็ม 2–3 วัน — สมควรได้ ไม่ใช่ขี้เกียจ\n🚶 ขยับเบาๆ หลังจากนั้น: เดิน ว่าย ปั่นสบาย\n🚫 ไม่มีความหนัก 7–10 วัน\n📝 เขียนสรุปเรซภายใน 48 ชม. ตอนความจำยังสด\n\nนักกีฬาที่ข้ามขั้นตอนนี้ จ่ายราคาในบล็อกถัดไป\n\nพักฟื้นให้เหมือนงานของคุณ เพราะมันคืองาน {context}",
+        platforms: ["instagram", "facebook", "linkedin"],
+        media: ["carousel", "text"],
+        disciplines: ["recovery", "race"],
+        vibes: ["educate", "motivate"],
+        ctas: ["save", "follow"],
+        variables: ["context"],
+      },
+    ],
+  },
 
 ];

@@ -527,5 +527,117 @@ export const trainingScience: KnowledgeEntry[] = [
       },
     ],
   },
+  {
+    id: "concurrent-training",
+    pillar: "training-science",
+    title: "Concurrent Training — Managing the Interference Effect",
+    summary:
+      "Training strength and endurance together can blunt adaptations ('interference effect') if sequenced badly. The fixes: lift before easy cardio, separate hard sessions by 6+ hours, and periodize emphasis blocks.",
+    keyFacts: [
+      "Interference is real but manageable with sequencing.",
+      "Strength first on combined days preserves both adaptations.",
+      "6+ hours between hard strength and hard endurance sessions.",
+      "Emphasis blocks (strength-block / endurance-block) reduce conflict.",
+    ],
+    source: "Concurrent training research (Hickson; Wilson et al.)",
+    templates: [
+      {
+        hook: "Cardio kills gains? Only if you schedule it like an amateur. 🔬",
+        hookTh: "คาร์ดิโอฆ่าเกนส์? เฉพาะคนที่จัดตารางแบบมือสมัครเล่น 🔬",
+        body: "The interference effect, solved:\n\n🥇 Lift FIRST on combined days\n⏰ 6+ hours between hard strength & hard cardio\n🗓️ Alternate emphasis: strength block → endurance block\n🍗 Protein up on hybrid days (recovery tax is real)\n\nYou can chase two rabbits — with a calendar, not with hope. {context}",
+        bodyTh: "ปัญหา interference effect แก้ได้ดังนี้:\n\n🥇 เวทก่อนในวันที่ซ้อมสองอย่าง\n⏰ เว้น 6+ ชม. ระหว่างเวทหนักกับคาร์ดิโอหนัก\n🗓️ สลับเฟส: บล็อกพละกำลัง → บล็อกเอนดูรันซ์\n🍗 เพิ่มโปรตีนในวันไฮบริด (ภาษีการฟื้นตัวมีจริง)\n\nไล่กระต่ายสองตัวได้ — ด้วยปฏิทิน ไม่ใช่ด้วยความหวัง {context}",
+        platforms: ["instagram", "linkedin", "facebook", "twitter"],
+        media: ["carousel", "text"],
+        disciplines: ["hyrox", "general"],
+        vibes: ["educate", "hot-take"],
+        ctas: ["save", "follow"],
+        variables: ["context"],
+      },
+    ],
+  },
+  {
+    id: "hybrid-athlete-rise",
+    pillar: "training-science",
+    title: "The Rise of the Hybrid Athlete",
+    summary:
+      "HYROX, DEKA and hybrid racing created a new athlete category: strong AND enduring. The training implication: specialists' plans don't transfer — hybrid athletes need concurrent periodization built for both.",
+    keyFacts: [
+      "Hybrid racing (HYROX etc.) is the fastest-growing fitness segment.",
+      "Specialist plans fail hybrid athletes — the blend needs its own plan.",
+      "The hybrid profile: top-decile engine + top-quartile strength.",
+      "Recovery management is the binding constraint, not motivation.",
+    ],
+    source: "Fitness racing industry trends; coaching practice",
+    templates: [
+      {
+        hook: "The fittest athlete of the next decade isn't a marathoner or a powerlifter. 🧬",
+        hookTh: "นักกีฬาที่ฟิตสุดของทศวรรษหน้า ไม่ใช่นักมาราธอนหรือเพาเวอร์ลิฟเตอร์ 🧬",
+        body: "It's the hybrid athlete:\n\n🫁 Top-decile aerobic engine\n💪 Top-quartile functional strength\n📊 Trained with concurrent periodization, not a Franken-plan\n\nHYROX didn't create a race. It created a species.\n\nAnd it needs its own training system — that's what I build. {context}",
+        bodyTh: "แต่คือนักกีฬาไฮบริด:\n\n🫁 เครื่องยนต์แอโรบิกระดับท็อปเดซิล\n💪 พละกำลังฟังก์ชันนัลระดับท็อปควอร์ไทล์\n📊 ซ้อมด้วย concurrent periodization ไม่ใช่แผนประกอบร่าง\n\nHYROX ไม่ได้สร้างแค่การแข่งขัน มันสร้างสปีชีส์ใหม่\n\nและมันต้องการระบบซ้อมของตัวเอง — นั่นคือสิ่งที่ผมสร้าง {context}",
+        platforms: ["instagram", "linkedin", "facebook", "twitter"],
+        media: ["carousel", "text"],
+        disciplines: ["hyrox", "general"],
+        vibes: ["educate", "hot-take", "motivate"],
+        ctas: ["follow", "dm"],
+        variables: ["context"],
+      },
+    ],
+  },
+  {
+    id: "zone2-strength-support",
+    pillar: "training-science",
+    title: "Zone 2 — The Hybrid Athlete's Recovery Engine",
+    summary:
+      "Low-intensity aerobic work isn't just endurance training for hybrid athletes — it's active recovery between lifting days: it drives blood flow, builds the fatigue-resistant base, and keeps total stress manageable.",
+    keyFacts: [
+      "Zone 2 between strength sessions speeds recovery via blood flow.",
+      "An aerobic base raises the ceiling on trainable strength volume.",
+      "30–45 min easy spins/rides on 'off' days beat total rest for hybrids.",
+      "The hybrid athlete's limit is systemic fatigue, not single-system fitness.",
+    ],
+    source: "Aerobic base research; hybrid recovery practice",
+    templates: [
+      {
+        hook: "Your rest day shouldn't be a couch day. Here's the upgrade. 🚴",
+        hookTh: "วันพักของคุณไม่ควรเป็นวันโซฟา นี่คืออัปเกรด 🚴",
+        body: "Zone 2 for hybrid athletes:\n\n🩸 30–45 min easy — flushes fatigue from lifting days\n🏗️ Builds the base that lets you handle MORE strength work\n🔋 Adds fitness without adding meaningful fatigue\n\nThe strongest endurance athletes and the most enduring strong athletes share one secret: easy aerobic work, religiously. {context}",
+        bodyTh: "Zone 2 สำหรับนักกีฬาไฮบริด:\n\n🩸 30–45 นาทีเบาๆ — ล้างความล้าจากวันเวท\n🏗️ สร้างเบสที่ทำให้รับวอลุ่มพละกำลังได้มากขึ้น\n🔋 เพิ่มความฟิตโดยแทบไม่เพิ่มความล้า\n\nนักเอนดูรันซ์ที่แข็งแกร่งสุด และนักเวทที่อึดสุด มีความลับเดียวกัน: งานแอโรบิกเบาๆ อย่างเคร่งครัด {context}",
+        platforms: ["instagram", "facebook", "linkedin"],
+        media: ["carousel", "text"],
+        disciplines: ["recovery", "hyrox", "bike"],
+        vibes: ["educate"],
+        ctas: ["save", "follow"],
+        variables: ["context"],
+      },
+    ],
+  },
+  {
+    id: "limiter-assessment",
+    pillar: "training-science",
+    title: "Find Your Limiter — Engine, Strength, or Transitions",
+    summary:
+      "Hybrid race analysis starts with the limiter question: are you losing time on the runs (engine), the stations (strength), or the transitions between (compromised running)? Train the limiter first — everything else is maintenance.",
+    keyFacts: [
+      "Split analysis shows where minutes leak: runs vs stations vs transitions.",
+      "Most endurance athletes' limiter: station strength.",
+      "Most gym athletes' limiter: compromised running.",
+      "Train the limiter first; maintain the strengths.",
+    ],
+    source: "Race split analysis methodology",
+    templates: [
+      {
+        hook: "Before you train harder, answer this: where does your race actually leak? 🕵️",
+        hookTh: "ก่อนจะซ้อมหนักขึ้น ตอบก่อน: เรซของคุณรั่วตรงไหน? 🕵️",
+        body: "The three leak points:\n\n🏃 Engine — slow run splits even fresh\n💪 Strength — stations take too long + too much out of you\n🔀 Transitions — run pace collapses AFTER stations\n\n80% of your training focus goes to the leak. 20% maintains the rest.\n\nA sim + honest splits = your diagnosis. {context}",
+        bodyTh: "จุดรั่วทั้งสาม:\n\n🏃 เครื่องยนต์ — สปลิตวิ่งช้าแม้ตอนสด\n💪 พละกำลัง — สเตชันกินเวลาและกินแรงเกิน\n🔀 ทรานซิชัน — เปซวิ่งพังหลังสเตชัน\n\n80% ของสมาธิการซ้อมไปที่จุดรั่ว 20% ดูแลส่วนที่เหลือ\n\nซิมหนึ่งครั้ง + สปลิตที่ซื่อสัตย์ = การวินิจฉัยของคุณ {context}",
+        platforms: ["instagram", "facebook", "linkedin", "twitter"],
+        media: ["carousel", "text"],
+        disciplines: ["hyrox", "race", "general"],
+        vibes: ["educate"],
+        ctas: ["save", "dm"],
+        variables: ["context"],
+      },
+    ],
+  },
 
 ];
