@@ -51,7 +51,7 @@ export const CTA_TEXT: Record<Exclude<CTA, "none">, string> = {
 };
 
 export const CTA_TEXT_TH: Record<Exclude<CTA, "none">, string> = {
-  follow: "ติดตามไว้สำหรับวิทยาศาสตร์ไตรกีฬาและ HYROX จากเจ้าของสถิติประเทศ 🏊🚴🏃🛷",
+  follow: "ติดตามไว้สำหรับวิทยาศาสตร์ไตรกีฬาและ HYROX จากอดีตเจ้าของสถิติประเทศ 🏊🚴🏃🛷",
   "comment-pb": "เมนต์บอก PB ของคุณหน่อย 👇",
   "comment-link": "ลิงก์แผนซ้อมอยู่ในคอมเมนต์แรก 👇",
   save: "เซฟไว้สำหรับบล็อกซ้อมถัดไป 📌",

@@ -24,8 +24,8 @@ export const coachSam: KnowledgeEntry[] = [
       {
         hook: "I coach the way I raced when I set a national record. 🇹🇭",
         hookTh: "ผมโค้ชแบบเดียวกับที่ผมแข่งตอนทำสถิติประเทศ 🇹🇭",
-        body: "2022. Outlaw Nottingham, UK. Full distance:\n\n🏊 3.8km swim\n🚴 180km bike\n🏃 42.2km run\n\nResult: Thailand national record for the iron distance. {context}\n\nNo talent story. Just a system, executed for years: measured training, honest data, boring consistency.\n\nThat system is what I build for my athletes now.",
-        bodyTh: "ปี 2022 Outlaw Nottingham อังกฤษ ระยะฟูล:\n\n🏊 ว่าย 3.8 กม.\n🚴 ปั่น 180 กม.\n🏃 วิ่ง 42.2 กม.\n\nผลลัพธ์: สถิติประเทศไทย ระยะไอรอน {context}\n\nไม่ใช่เรื่องพรสวรรค์ แค่ระบบที่ทำต่อเนื่องหลายปี: ซ้อมแบบวัดได้ ข้อมูลแบบซื่อสัตย์ ความสม่ำเสมอแบบน่าเบื่อ\n\nระบบนั้นคือสิ่งที่ผมสร้างให้นักกีฬาของผมทุกคนตอนนี้",
+        body: "2022. Outlaw Nottingham, UK. Full distance:\n\n🏊 3.8km swim\n🚴 180km bike\n🏃 42.2km run\n\nResult: the Thailand national record for the iron distance at the time. {context}\n\nNo talent story. Just a system, executed for years: measured training, honest data, boring consistency.\n\nThat system is what I build for my athletes now.",
+        bodyTh: "ปี 2022 Outlaw Nottingham อังกฤษ ระยะฟูล:\n\n🏊 ว่าย 3.8 กม.\n🚴 ปั่น 180 กม.\n🏃 วิ่ง 42.2 กม.\n\nผลลัพธ์: สถิติประเทศไทย ระยะไอรอน (ในขณะนั้น) {context}\n\nไม่ใช่เรื่องพรสวรรค์ แค่ระบบที่ทำต่อเนื่องหลายปี: ซ้อมแบบวัดได้ ข้อมูลแบบซื่อสัตย์ ความสม่ำเสมอแบบน่าเบื่อ\n\nระบบนั้นคือสิ่งที่ผมสร้างให้นักกีฬาของผมทุกคนตอนนี้",
         platforms: ["instagram", "facebook", "linkedin"],
         media: ["photo", "carousel", "text"],
         disciplines: ["race", "general"],
@@ -162,7 +162,7 @@ export const coachSam: KnowledgeEntry[] = [
   {
     id: "sam-why-coach",
     pillar: "coach-sam",
-    title: "Why a Record Holder Coaches Age-Groupers",
+    title: "Why a Former Record Holder Coaches Age-Groupers",
     summary:
       "The point of the record was never the record — it was building a repeatable system any working athlete can run. Coach Sam's athletes are professionals, parents and first-timers chasing their own version of impossible.",
     keyFacts: [

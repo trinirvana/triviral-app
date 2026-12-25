@@ -229,8 +229,8 @@ export const hyrox: KnowledgeEntry[] = [
     source: "Tri Nirvana Pro coaching offer",
     templates: [
       {
-        hook: "HYROX plans are here. Built by a national record holder. 📋",
-        hookTh: "แผนซ้อม HYROX มาแล้ว สร้างโดยเจ้าของสถิติประเทศ 📋",
+        hook: "HYROX plans are here. Built by a former national record holder. 📋",
+        hookTh: "แผนซ้อม HYROX มาแล้ว สร้างโดยอดีตเจ้าของสถิติประเทศ 📋",
         body: "Tri Nirvana Pro now coaches HYROX:\n\n📋 Full periodized plan on TrainingPeaks\n🛷 Station progressions + compromised running built in\n📊 Sim testing every 4–6 weeks with split analysis\n🏋️ Scales to YOUR equipment — full gym or garage\n\nSame system that built an iron-distance national record. Pointed at HYROX.\n\nDM \"PLAN\" to start. {context}",
         bodyTh: "Tri Nirvana Pro รับโค้ช HYROX แล้ว:\n\n📋 แผนครบทุกช่วงบน TrainingPeaks\n🛷 โปรเกรสชันสเตชัน + compromised running ในตัว\n📊 ทดสอบซิมทุก 4–6 สัปดาห์พร้อมวิเคราะห์สปลิต\n🏋️ ปรับตามอุปกรณ์ของคุณ — ยิมเต็มรูปแบบหรือโรงรถ\n\nระบบเดียวกับที่สร้างสถิติประเทศไทย หันมาเล็งที่ HYROX\n\nDM คำว่า \"PLAN\" เพื่อเริ่ม {context}",
         platforms: ["instagram", "facebook", "linkedin", "twitter"],
